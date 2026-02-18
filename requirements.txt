@@ -1,0 +1,4 @@
+requests>=2.31.0
+
+# Dev / test
+pytest>=7.0.0
